@@ -1,5 +1,0 @@
----
-title: Seite
----
-
-Deutsch.

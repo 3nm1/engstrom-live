@@ -1,5 +1,0 @@
----
-title: Short post
----
-
-Word.

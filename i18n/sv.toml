@@ -1,0 +1,305 @@
+[brand_tagline]
+other = "Fältanteckningar från en ingenjörs laboratorium"
+
+[menu_label]
+other = "Meny"
+
+[language_switcher]
+other = "Byt språk"
+
+[nav_archive]
+other = "Arkiv"
+
+[nav_about]
+other = "Om"
+
+[nav_tags]
+other = "Taggar"
+
+[nav_follow]
+other = "RSS"
+
+[nav_primary]
+other = "Huvudnavigering"
+
+[skip_to_content]
+other = "Hoppa till innehåll"
+
+[home_eyebrow]
+other = "Fältanteckningar från en ingenjör"
+
+[home_title_prefix]
+other = "Artiklar för nyfikna sinnen som vill förstå"
+
+[home_title_accent]
+other = "enheter"
+
+[home_title_suffix]
+other = "och hitta kopplingar."
+
+[home_title_html]
+other = "Artiklar för nyfikna sinnen som vill förstå <span>enheter</span> och hitta kopplingar."
+
+[home_text]
+other = "Detta är en teknisk blogg som samlar anteckningar, skisser och kartor över anslutna system. Innehållet är skrivet för att kunna återbesökas: delvis som laboratoriejournal, delvis som karta, och delvis som påminnelse om att noggrann observation oftast slår ett högre verktyg."
+
+[home_cta_archive]
+other = "Till arkivet"
+
+[home_cta_about]
+other = "Om författaren"
+
+[home_caption_1]
+other = "Engströms hemmalabb"
+
+[home_caption_2]
+other = "arkiv online"
+
+[archive_kicker]
+other = "Arkiv"
+
+[archive_title]
+other = "Senaste fältanteckningar"
+
+[archive_text]
+other = "Långa läsningar och anteckningar i en ström, med tillräcklig struktur för att kännas som en forskningsanteckningsbok istället för ett nyhetsflöde."
+
+[archive_browse]
+other = "Till arkivet"
+
+[empty_posts]
+other = "Inga inlägg är publicerade i den här sektionen än."
+
+[author_kicker]
+other = "Om författaren"
+
+[author_title]
+other = "Forskningsledd text och tekniska anteckningar"
+
+[author_fallback]
+other = "Mikael Engström är en ingenjör som driver ett hemmalabb på Talos och Kubernetes, och skriver ner hur det hänger ihop så att det går att hitta igen."
+
+[focus_kicker]
+other = "Fokusområden"
+
+[focus_title]
+other = "Arbetsområden"
+
+[focus_item_1]
+other = "Ett Talos-kluster som ska gå att bygga om från Git"
+
+[focus_item_2]
+other = "Media, filer och inloggning som hänger ihop utan ett konto per app"
+
+[focus_item_3]
+other = "Anteckningar som fortfarande stämmer ett halvår senare"
+
+[empty_tags]
+other = "Inga taggar finns ännu."
+
+[graph_kicker]
+other = "Kunskapsgraf"
+
+[graph_text]
+other = "Arkivkarta: byt läge och hoppa mellan taggar eller direkta länkar mellan essäer."
+
+[graph_aria]
+other = "Interaktiv kunskapsgraf med länkar till arkivets taggar och essäer"
+
+[graph_modes_aria]
+other = "Lägen för kunskapsgrafen"
+
+[graph_mode_tags]
+other = "Taggar och essäer"
+
+[graph_mode_posts]
+other = "Bara essäer"
+
+[graph_posts_aria]
+other = "Graf över interna länkar mellan arkivets essäer"
+
+[article_graph_kicker]
+other = "Graf"
+
+[article_graph_aria]
+other = "Lokal graf för den aktuella essän"
+
+[article_graph_legend_1]
+other = "aktuell essä"
+
+[article_graph_legend_2]
+other = "länkad essä"
+
+[article_graph_legend_3]
+other = "tagg"
+
+[article_rail_hide]
+other = "Dölj sidopanel"
+
+[article_rail_show]
+other = "Visa sidopanel"
+
+[follow_kicker]
+other = "Följ"
+
+[follow_title]
+other = "Läs långtexten, och håll sedan arkivet nära."
+
+[follow_text]
+other = "Prenumerera via RSS, eller använd de publika profillänkarna när du vill den snabbaste vägen tillbaka till arkivet."
+
+[follow_rss]
+other = "Prenumerera via RSS"
+
+[follow_social]
+other = "Öppna social profil"
+
+[list_fallback]
+other = "En direkt vy över det publicerade arkivet på det aktuella språket."
+
+[list_caption_1]
+other = "sorterat efter datum"
+
+[list_caption_2]
+other = "språkanpassat arkiv"
+
+[back_home]
+other = "Tillbaka till startsidan"
+
+[post_kicker]
+other = "Essä"
+
+[related_kicker]
+other = "Närliggande noder"
+
+[related_title]
+other = "Mer från arkivet"
+
+[share_aria]
+other = "Knappar för att dela den här essän i sociala nätverk och via e-post"
+
+[share_prompt]
+other = "Dela det här inlägget på:"
+
+[share_x]
+other = "Dela på X"
+
+[share_bluesky]
+other = "Dela på Bluesky"
+
+[share_vk]
+other = "Dela på VK"
+
+[share_linkedin]
+other = "Dela på LinkedIn"
+
+[share_reddit]
+other = "Dela på Reddit"
+
+[share_telegram]
+other = "Dela på Telegram"
+
+[share_mastodon]
+other = "Dela på Mastodon"
+
+[share_hn]
+other = "Dela på Hacker News"
+
+[share_email]
+other = "Dela via e-post"
+
+[back_to_top]
+other = "Tillbaka till toppen"
+
+[post_meta_title]
+other = "Om inlägget"
+
+[meta_author]
+other = "Författare"
+
+[meta_published]
+other = "Publicerad"
+
+[meta_reading]
+other = "Lästid"
+
+[meta_language]
+other = "Språk"
+
+[minutes_short]
+other = "min"
+
+[toc_title]
+other = "På den här sidan"
+
+[taxonomy_kicker]
+other = "Taxonomi"
+
+[taxonomy_text]
+other = "Inlägg som hör ihop genom samma ämneskluster."
+
+[terms_text]
+other = "En navigerbar karta över arkivets ämnen."
+
+[entries_label]
+other = "inlägg"
+
+[about_kicker]
+other = "Om"
+
+[about_fallback]
+other = "Hemmalabb, GitOps och anteckningar som ska gå att hitta igen."
+
+[about_intro_kicker]
+other = "Introduktion"
+
+[about_intro_title]
+other = "Mikael Engström skriver om labbet han faktiskt driftar hemma."
+
+[about_intro_p1]
+other = "Mikael Engström är ingenjör och driver ett hemmalabb på Talos och Kubernetes. Klustret sköts med Flux: Git är källan, och det som står i repot är det som ska köra."
+
+[about_intro_p2]
+other = "Ovanpå det finns det hushållet använder: film och serier, filer, en gemensam inloggning och en wiki för att komma ihåg varför något byggdes som det gjorde."
+
+[about_intro_p3]
+other = "De här sidorna är den publika kortversionen. Driftdetaljer, adresser och återställning stannar i den privata dokumentationen."
+
+[about_focus_text]
+other = "Det som får mest tid just nu:"
+
+[about_archive_kicker]
+other = "Arkiv"
+
+[about_archive_title]
+other = "Sidan är en arbetsbok, inte ett flöde av inlägg som glöms bort."
+
+[about_archive_p1]
+other = "Här samlas hur labbet är uppbyggt och vad som körs, skrivet så att det går att läsa utan att ha repot öppet."
+
+[about_archive_p2]
+other = "Vill du gå via ämne, använd taggar och grafen. Vill du läsa i ordning, börja med de senaste anteckningarna nedan."
+
+[recent_work_kicker]
+other = "Nya inlägg i arkivet"
+
+[footer_rights]
+other = "Alla rättigheter förbehållna."
+
+[footer_published_with]
+other = "Publicerad med"
+
+[footer_theme]
+other = "Tema"
+
+[footer_by]
+other = "av"
+
+[footer_theme_attribution]
+other = "Temat {{ .theme }} av {{ .author }}."
+
+[not_found_title]
+other = "Sidan har drivit bort från kartan."
+
+[not_found_text]
+other = "Länken är föråldrad eller rutten har ändrats. Använd arkivet för att hitta tråden igen."

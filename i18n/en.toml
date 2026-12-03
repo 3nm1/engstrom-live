@@ -1,0 +1,74 @@
+[home_eyebrow]
+other = "Field notes from a homelab"
+
+[home_title_prefix]
+other = "Notes for anyone who wants to see how a"
+
+[home_title_accent]
+other = "homelab"
+
+[home_title_suffix]
+other = "is actually put together."
+
+[home_title_html]
+other = "Notes for anyone who wants to see how a <span>homelab</span> is actually put together."
+
+[home_text]
+other = "A public short version of a Talos and Kubernetes lab at home: how it is built, how GitOps keeps it honest, and which services the household uses."
+
+[home_cta_about]
+other = "About the author"
+
+[home_caption_1]
+other = "Engström homelab"
+
+[home_caption_2]
+other = "notes online"
+
+[author_kicker]
+other = "About the author"
+
+[author_title]
+other = "Notes from a lab that has to keep working after the context is gone."
+
+[author_fallback]
+other = "Mikael Engström is an engineer who runs a homelab on Talos and Kubernetes, and writes down how it fits together so it can be found again."
+
+[focus_item_1]
+other = "A Talos cluster that should be rebuildable from Git"
+
+[focus_item_2]
+other = "Media, files, and sign-in that do not need an account per app"
+
+[focus_item_3]
+other = "Notes that are still true six months later"
+
+[about_fallback]
+other = "A homelab, GitOps, and notes meant to be found again."
+
+[about_intro_kicker]
+other = "Introduction"
+
+[about_intro_title]
+other = "Mikael Engström writes about the lab he actually runs at home."
+
+[about_intro_p1]
+other = "Mikael Engström is an engineer who runs a homelab on Talos and Kubernetes. Flux applies what is in Git, and Git is what the cluster is supposed to match."
+
+[about_intro_p2]
+other = "On top of that are the things the household uses: film and series, files, a shared sign-in, and a wiki for remembering why something was built that way."
+
+[about_intro_p3]
+other = "These pages are the public short version. Operational detail, addresses, and recovery steps stay in the private documentation."
+
+[about_focus_text]
+other = "What gets the most time right now:"
+
+[about_archive_title]
+other = "This site is a working notebook, not a stream of posts that get forgotten."
+
+[about_archive_p1]
+other = "It collects how the lab is built and what runs on it, written so it can be read without the repository open."
+
+[about_archive_p2]
+other = "If you want to move by topic, use the tags and the graph. If you want a linear start, begin with the newest notes below."

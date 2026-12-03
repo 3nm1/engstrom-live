@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Operations on Engströms homelab</title>
+    <link>https://engstrom.live/en/categories/operations/</link>
+    <description>Technical notes and essays from a homelab.</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <atom:link href="https://engstrom.live/en/categories/operations/index.xml" rel="self" type="application/rss+xml" />
+    
+      <item>
+        <title>What runs at home</title>
+        <link>https://engstrom.live/en/posts/what-runs/</link>
+        <pubDate>Thu, 03 Dec 2026 10:00:00 &#43;0100</pubDate>
+        <guid>https://engstrom.live/en/posts/what-runs/</guid>
+        <description>&lt;p&gt;The platform is stable enough to be used for real. What shows up day to day is not Talos. It is a few services with different jobs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Media.&lt;/strong&gt; Search, watching, and downloading are one chain: Prowlarr finds, Sonarr, Radarr, and Lidarr watch, and a download is unpacked before Jellyfin is told the library changed. Film and series exist in more than one quality, with stricter rules for the heavier copy. Playback that needs transcoding lands on the node with the Quadro P2000. Requests from the household go through Seerr, subtitles through Bazarr.&lt;/p&gt;</description>
+      </item>
+    
+      <item>
+        <title>Git is the source of truth</title>
+        <link>https://engstrom.live/en/posts/gitops/</link>
+        <pubDate>Thu, 26 Nov 2026 10:00:00 &#43;0100</pubDate>
+        <guid>https://engstrom.live/en/posts/gitops/</guid>
+        <description>&lt;p&gt;The lab starts from &lt;a href=&#34;https://github.com/onedr0p/cluster-template&#34;&gt;onedr0p/cluster-template&lt;/a&gt;: Talos, Flux, and one directory per app. The template is not the point. The point is that six months later it should be possible to see why something is the way it is, without digging through a live cluster.&lt;/p&gt;
+&lt;p&gt;Flux reads Git about once a minute. When the cluster and the repository disagree, Git wins. A manual &lt;code&gt;kubectl&lt;/code&gt; edit is a loan, not a decision. The same applies to Helm: uninstalling a release by hand often leaves volumes behind, and Flux then recreates the app into an awkward state.&lt;/p&gt;</description>
+      </item>
+    
+      <item>
+        <title>How the homelab is put together</title>
+        <link>https://engstrom.live/en/posts/the-lab/</link>
+        <pubDate>Thu, 12 Nov 2026 10:00:00 &#43;0100</pubDate>
+        <guid>https://engstrom.live/en/posts/the-lab/</guid>
+        <description>&lt;p&gt;The lab is a home network that should be possible to rebuild. The machines are older servers under Proxmox. On top of them, Kubernetes runs on &lt;a href=&#34;https://www.talos.dev&#34;&gt;Talos&lt;/a&gt;: a small operating system with no SSH and no shell on the nodes. Configuration is declarative, and a node is meant to be replaced rather than repaired in place.&lt;/p&gt;
+&lt;p&gt;The cluster shape is deliberately small. Three nodes are both control plane and worker, so etcd has a quorum without a larger fleet. A fourth node is only a worker and carries an NVIDIA card, a Quadro P2000, which Jellyfin uses when something needs transcoding. The control-plane nodes also run ordinary workloads. That is practical at this size, and it is why heavy jobs are preferred on the GPU node.&lt;/p&gt;</description>
+      </item>
+    
+  </channel>
+</rss>

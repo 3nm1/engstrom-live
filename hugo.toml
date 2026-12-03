@@ -1,8 +1,94 @@
-# From this directory, after editing content:
-#   hugo --minify
-#   tar -C public -czf site.tar.gz .
-# Commit public/ and site.tar.gz. Do not commit themes/ananke.
 baseURL = 'https://engstrom.live/'
-locale = 'sv-se'
 title = 'Engströms homelab'
-theme = 'ananke'
+theme = 'dragon-lab'
+defaultContentLanguage = "sv"
+defaultContentLanguageInSubdir = true
+locale = 'sv-SE'
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[outputs]
+  home = ["HTML", "JSON"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      wrapStandAloneImageWithinParagraph = false
+
+  [markup.highlight]
+    codeFences = true
+    style = "monokai"
+
+[params]
+  author = "Mikael Engström"
+  description = "Tekniska anteckningar och essäer från ett hemmalabb."
+  images = ["images/me.jpg"]
+  heroImage = "images/me.jpg"
+  aboutImage = "images/me.jpg"
+  aboutImageAlt = "Porträtt av Mikael Engström."
+  aboutSocial = ["github", "linkedin", "telegram"]
+  themeColor = "#09090c"
+
+  # Optional. Analytics scripts are rendered only in production builds.
+  # [params.analytics]
+  #   google = "G-XXXXXXXXXX"
+  #   yandex = "12345678"
+
+  [params.footer]
+    showCopyright = true
+    showHugoAttribution = true
+    showThemeAttribution = true
+    themeName = "Dragon Lab"
+    themeURL = "https://github.com/dukebarman/dragon-lab"
+    themeAuthorName = "dukeBarman"
+    themeAuthorURL = "https://dukebarman.pro"
+
+  [[params.social]]
+    name = "github"
+    url = "https://github.com/3nm1"
+
+  [[params.social]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/mikael-engstr%C3%B6m/"
+
+  [[params.social]]
+    name = "telegram"
+    url = "https://t.me/mikael_3nm1"
+
+[languages]
+  [languages.en]
+    weight = 2
+    contentDir = "content/english"
+    locale = "en-US"
+
+    [languages.en.params]
+      description = "Technical notes and essays from a homelab."
+      brandName = "Homelab notes"
+      brandTagline = "field notes / home lab"
+      homeSubtitle = "Notes from the homelab: Talos, Flux, and the services the house actually uses."
+
+  [languages.sv]
+    weight = 1
+    contentDir = "content/swedish"
+    locale = "sv-SE"
+
+    [languages.sv.params]
+      brandName = "Mina anteckningar"
+      brandTagline = "fältanteckningar / systemarkiv"
+      homeSubtitle = "Anteckningar från hemmalabbet: Talos, Flux och tjänsterna som faktiskt används hemma."
+
+[menus]
+  [[menus.main]]
+    identifier = "nav_archive"
+    pageRef = "posts"
+    weight = 10
+
+  [[menus.main]]
+    identifier = "nav_about"
+    pageRef = "about"
+    weight = 20

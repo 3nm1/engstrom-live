@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Drift on Engströms homelab</title>
+    <link>https://engstrom.live/sv/categories/drift/</link>
+    <description>Tekniska anteckningar och essäer från ett hemmalabb.</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>sv-SE</language>
+    <atom:link href="https://engstrom.live/sv/categories/drift/index.xml" rel="self" type="application/rss+xml" />
+    
+      <item>
+        <title>Vad som kör hemma</title>
+        <link>https://engstrom.live/sv/posts/tjansterna/</link>
+        <pubDate>Thu, 03 Dec 2026 10:00:00 &#43;0100</pubDate>
+        <guid>https://engstrom.live/sv/posts/tjansterna/</guid>
+        <description>&lt;p&gt;Plattformen är stabil nog att användas på riktigt. Det som syns till vardags är inte Talos, utan ett fåtal tjänster med olika jobb.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Media.&lt;/strong&gt; Sök, bevakning och hämtning hänger ihop i en kedja: Prowlarr hittar, Sonarr, Radarr och Lidarr bevakar, och det som laddas ner packas upp innan Jellyfin får veta att biblioteket ändrats. Film och serier finns i mer än en kvalitet, med stramare regler för den tyngre varianten. Uppspelning som behöver transkodas hamnar på noden med Quadro P2000. Önskemål från hushållet går via Seerr, undertexter via Bazarr.&lt;/p&gt;</description>
+      </item>
+    
+      <item>
+        <title>Git är källan, inte klustret</title>
+        <link>https://engstrom.live/sv/posts/gitops/</link>
+        <pubDate>Thu, 26 Nov 2026 10:00:00 &#43;0100</pubDate>
+        <guid>https://engstrom.live/sv/posts/gitops/</guid>
+        <description>&lt;p&gt;Labbet utgår från &lt;a href=&#34;https://github.com/onedr0p/cluster-template&#34;&gt;onedr0p/cluster-template&lt;/a&gt;: Talos, Flux och en katalog per app. Poängen är inte mallen i sig. Poängen är att ett halvår senare ska det gå att se varför något är som det är, utan att gräva i ett levande kluster.&lt;/p&gt;
+&lt;p&gt;Flux läser Git ungefär varje minut. Om klustret och repot inte stämmer överens vinner Git. En manuell &lt;code&gt;kubectl&lt;/code&gt;-ändring är därför ett lån, inte ett beslut. Samma sak gäller Helm: att avinstallera en release för hand lämnar ofta kvar volymer och ett läge som Flux sedan återskapar snett.&lt;/p&gt;</description>
+      </item>
+    
+      <item>
+        <title>Hur hemmalabbet är uppbyggt</title>
+        <link>https://engstrom.live/sv/posts/labbet/</link>
+        <pubDate>Thu, 12 Nov 2026 10:00:00 &#43;0100</pubDate>
+        <guid>https://engstrom.live/sv/posts/labbet/</guid>
+        <description>&lt;p&gt;Labbet är ett hemmanät som ska gå att bygga om. Maskinerna är äldre servrar under Proxmox. Ovanpå dem kör Kubernetes på &lt;a href=&#34;https://www.talos.dev&#34;&gt;Talos&lt;/a&gt;: ett litet operativsystem utan SSH och utan skal på noderna. Konfigurationen är deklarativ, och en nod är tänkt att bytas ut snarare än att lagas på plats.&lt;/p&gt;
+&lt;p&gt;Klusterformen är medvetet enkel. Tre noder är både control plane och worker, så etcd har kvorum utan en extra maskinpark. En fjärde nod är bara worker och bär ett NVIDIA-kort, en Quadro P2000, som Jellyfin använder när något behöver transkodas. Control plane-noderna kör också vanliga arbetslaster. Det är praktiskt i den här skalan, och det är också skälet att tunga jobb helst hamnar på GPU-noden.&lt;/p&gt;</description>
+      </item>
+    
+  </channel>
+</rss>
