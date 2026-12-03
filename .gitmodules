@@ -1,0 +1,3 @@
+[submodule "themes/dragon-lab"]
+	path = themes/dragon-lab
+	url = https://github.com/dukebarman/dragon-lab.git
